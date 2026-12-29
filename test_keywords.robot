@@ -41,7 +41,7 @@ The user should be able to add records
 
     Update Employee Salary   ${name}    ${updated_salary}
 
-    Sleep    2s
+    Sleep    2s    #wait
 
 
     Delete Created Records    ${count}     
