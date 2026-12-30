@@ -27,7 +27,6 @@ The user should be able to select widgets
    
 The user should be able to add records 
 
-    
     Wait Until Keyword Succeeds   2x   2    Click Element    ${webtables_xpath}
     Sleep    1s
     Click Button    ${addbutton_xpath}
@@ -35,14 +34,9 @@ The user should be able to add records
     ${count}=    Get Length    ${firstName}
     Log    ${count}
 
-    Set Global Variable    ${count}
 
     Entering the details    ${count}
-
     Update Employee Salary   ${name}    ${updated_salary}
-
-    Sleep    2s    #wait
-
-
+    Sleep    3s    
     Delete Created Records    ${count}     
   

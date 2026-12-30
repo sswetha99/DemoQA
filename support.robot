@@ -32,8 +32,25 @@ Enter Record Details
     Input Text    ${age_xpath}    ${age}
     Input Text    ${salary_xpath}    ${salary}
     Input Text    ${department_xpath}    ${department}
+    Sleep    5s
     Capture Page Screenshot
-    Click Button    ${submit_xpath}       
+    Click Button    ${submit_xpath}      
+
+
+Entering the details
+    [Arguments]    ${count}
+    FOR    ${i}    IN RANGE    ${count}
+        
+        Enter Record Details    ${firstName}[${i}]    ${lastName}[${i}]    ${emails}[${i}]    ${ages}[${i}]    ${salaries}[${i}]    ${departments}[${i}]    
+        # Sleep    3s
+        # Capture Page Screenshot
+        Click Button    ${addbutton_xpath}
+        
+
+    END
+
+    Click Button    ${closebutton_xpath}
+ 
 
 Update Employee Salary
     [Arguments]    ${name}    ${updated_salary}
@@ -44,6 +61,8 @@ Update Employee Salary
     Sleep    2s
     Clear Element Text    ${salary_xpath}
     Input Text    ${salary_xpath}    ${updated_salary}
+    Sleep    3s
+    Capture Page Screenshot
     Click Button    ${submit_xpath}
 
 Delete Created Records
@@ -66,14 +85,3 @@ Delete Created Records
     Should Be Equal As Integers    ${deleted_count}    ${count}
 
 
-Entering the details
-    [Arguments]    ${count}
-    FOR    ${i}    IN RANGE    ${count}
-
-        Enter Record Details    ${firstName}[${i}]    ${lastName}[${i}]    ${emails}[${i}]    ${ages}[${i}]    ${salaries}[${i}]    ${departments}[${i}]    
-
-        Click Button    ${addbutton_xpath}
-    Capture Page Screenshot
-    END
-
-    Click Button    ${closebutton_xpath}
