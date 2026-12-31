@@ -1,0 +1,982 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.10.4 on win32)" generated="2026-12-31T12:16:55.958662" rpa="false" schemaversion="5">
+<suite id="s1" name="DemoQA" source="c:\Users\SwethaMurugesan\OneDrive - Archimedis Digital\Python_Practice\Robot Framework\DemoQA">
+<suite id="s1-s1" name="Test" source="c:\Users\SwethaMurugesan\OneDrive - Archimedis Digital\Python_Practice\Robot Framework\DemoQA\test.robot">
+<test id="s1-s1-t1" name="TC01" line="8">
+<kw name="When select Demosite" owner="test_keywords">
+<kw name="The user should be able to open Demosite" owner="test_keywords">
+<kw name="Should be able to open page" owner="support">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:16:56.321410" level="INFO">Opening browser 'edge' to base url 'https://demoqa.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${browser}</arg>
+<arg>--Incognito</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-31T12:16:56.321410" elapsed="5.046249"/>
+</kw>
+<kw name="Set Window Size" owner="SeleniumLibrary">
+<arg>1920</arg>
+<arg>1080</arg>
+<doc>Sets current windows size to given ``width`` and ``height``.</doc>
+<status status="PASS" start="2026-12-31T12:17:01.368669" elapsed="0.390197"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-31T12:17:01.760872" elapsed="0.061623"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:02.156883" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-322.png"&gt;&lt;img src="selenium-screenshot-322.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-31T12:17:01.823998" elapsed="0.341026"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-31T12:17:04.211692" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-31T12:17:02.165535" elapsed="2.048660"/>
+</kw>
+<arg>${URL}</arg>
+<arg>${browser}</arg>
+<status status="PASS" start="2026-12-31T12:16:56.320409" elapsed="7.893786"/>
+</kw>
+<status status="PASS" start="2026-12-31T12:16:56.318411" elapsed="7.897333"/>
+</kw>
+<status status="PASS" start="2026-12-31T12:16:56.317403" elapsed="7.898341"/>
+</kw>
+<kw name="When select Widgets" owner="test_keywords">
+<kw name="The user should be able to select widgets" owner="test_keywords">
+<kw name="Select Menu" owner="support">
+<kw name="Format String" owner="String">
+<msg time="2026-12-31T12:17:04.248960" level="INFO">${menu_xpath} = //a[@href='/widgets']</msg>
+<var>${menu_xpath}</var>
+<arg>//a[@href='/{}']</arg>
+<arg>${menu_name}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-31T12:17:04.247579" elapsed="0.001925"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:04.253363" level="INFO">Clicking element '//a[@href='/widgets']'.</msg>
+<arg>${menu_xpath}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:04.250009" elapsed="0.371293"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:04.980646" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-323.png"&gt;&lt;img src="selenium-screenshot-323.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-31T12:17:04.621302" elapsed="0.360702"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-31T12:17:05.201661" level="INFO">${submenu_xpath} = (//div[@class='header-text'])[1]</msg>
+<var>${submenu_xpath}</var>
+<arg>(//div[@class='header-text'])[{}]</arg>
+<arg>${submenu_index}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-31T12:17:04.983034" elapsed="0.234471"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:05.224698" level="INFO">Clicking element '(//div[@class='header-text'])[1]'.</msg>
+<arg>${submenu_xpath}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:05.217505" elapsed="0.999135"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-31T12:17:07.257809" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-31T12:17:06.217996" elapsed="1.040319"/>
+</kw>
+<arg>widgets</arg>
+<arg>1</arg>
+<status status="PASS" start="2026-12-31T12:17:04.244241" elapsed="3.015081"/>
+</kw>
+<status status="PASS" start="2026-12-31T12:17:04.242629" elapsed="3.016693"/>
+</kw>
+<status status="PASS" start="2026-12-31T12:17:04.241612" elapsed="3.017710"/>
+</kw>
+<kw name="When select Web Tables" owner="test_keywords">
+<kw name="The user should be able to add records" owner="test_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:07.264348" level="INFO">Clicking element '//span[text()='Web Tables']'.</msg>
+<arg>${webtables_xpath}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:07.263837" elapsed="0.106535"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-31T12:17:08.376361" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-31T12:17:07.370372" elapsed="1.018048"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:08.435847" level="INFO">Clicking button '//button[@id='addNewRecordButton']'.</msg>
+<arg>${addbutton_xpath}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:08.389418" elapsed="0.823302"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-12-31T12:17:09.214224" level="INFO">${count} = 3</msg>
+<var>${count}</var>
+<arg>3</arg>
+<doc>Returns the given values which can then be assigned to a variable.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.214224" elapsed="0.000000"/>
+</kw>
+<kw name="Entering the details" owner="support">
+<kw name="Create List" owner="BuiltIn">
+<msg time="2026-12-31T12:17:09.222060" level="INFO">@{usercreated_emails} = [ ]</msg>
+<var>@{usercreated_emails}</var>
+<doc>Creates and returns a list containing the given items.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.220509" elapsed="0.001551"/>
+</kw>
+<kw name="Create List" owner="BuiltIn">
+<msg time="2026-12-31T12:17:09.237046" level="INFO">@{usercreated_names} = [ ]</msg>
+<var>@{usercreated_names}</var>
+<doc>Creates and returns a list containing the given items.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.223500" elapsed="0.017233"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<if>
+<branch type="IF" condition="${i} &gt; 0">
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>${addbutton_xpath}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-12-31T12:17:09.260149" elapsed="0.008597"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${firstname_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-12-31T12:17:09.269740" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-12-31T12:17:09.254145" elapsed="0.040045"/>
+</branch>
+<status status="PASS" start="2026-12-31T12:17:09.254145" elapsed="0.040045"/>
+</if>
+<kw name="Generate Random String" owner="String">
+<msg time="2026-12-31T12:17:09.304441" level="INFO">${firstname} = Ylffb</msg>
+<var>${firstname}</var>
+<arg>5</arg>
+<arg>[LETTERS]</arg>
+<doc>Generates a string with a desired `length` from the given `chars`.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.295313" elapsed="0.022075"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-31T12:17:09.485856" level="INFO">Ylffb</msg>
+<arg>${firstname}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.318972" elapsed="0.167392"/>
+</kw>
+<kw name="Get Substring" owner="String">
+<msg time="2026-12-31T12:17:09.496381" level="INFO">${first_char} = Y</msg>
+<var>${first_char}</var>
+<arg>${firstname}</arg>
+<arg>0</arg>
+<arg>1</arg>
+<doc>Returns a substring from `start` index to `end` index.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.487589" elapsed="0.015118"/>
+</kw>
+<kw name="Get Substring" owner="String">
+<msg time="2026-12-31T12:17:09.545878" level="INFO">${last_char} = b</msg>
+<var>${last_char}</var>
+<arg>${firstname}</arg>
+<arg>-1</arg>
+<doc>Returns a substring from `start` index to `end` index.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.519081" elapsed="0.029317"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-12-31T12:17:09.566055" level="INFO">${lastname} = Yb</msg>
+<var>${lastname}</var>
+<arg>${first_char}${last_char}</arg>
+<doc>Returns the given values which can then be assigned to a variable.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.549405" elapsed="0.019173"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-12-31T12:17:09.625838" level="INFO">${email} = Ylffb0@gmail.com</msg>
+<var>${email}</var>
+<arg>${firstname}${i}@gmail.com</arg>
+<doc>Returns the given values which can then be assigned to a variable.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.612416" elapsed="0.014005"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-12-31T12:17:09.627951" level="INFO">${age} = 48</msg>
+<var>${age}</var>
+<arg>random.randint(20, 50)</arg>
+<arg>modules=random</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.626932" elapsed="0.002009"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-12-31T12:17:09.630783" level="INFO">${salary} = 46057</msg>
+<var>${salary}</var>
+<arg>random.randint(10000, 50000)</arg>
+<arg>modules=random</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.628941" elapsed="0.001842"/>
+</kw>
+<kw name="Generate Random String" owner="String">
+<msg time="2026-12-31T12:17:09.631614" level="INFO">${department} = sMQmr</msg>
+<var>${department}</var>
+<arg>5</arg>
+<arg>[LETTERS]</arg>
+<doc>Generates a string with a desired `length` from the given `chars`.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.631614" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${firstname_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.633021" elapsed="0.073865"/>
+</kw>
+<kw name="Enter Record Details" owner="support">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:09.715422" level="INFO">Typing text 'Ylffb' into text field '//input[@id='firstName']'.</msg>
+<arg>${firstname_xpath}</arg>
+<arg>${firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.712432" elapsed="0.174322"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:09.890774" level="INFO">Typing text 'Yb' into text field '//input[@id='lastName']'.</msg>
+<arg>${secondname_xpath}</arg>
+<arg>${lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:09.887769" elapsed="0.216440"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:10.105217" level="INFO">Typing text 'Ylffb0@gmail.com' into text field '//input[@id='userEmail']'.</msg>
+<arg>${email_xpath}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:10.105217" elapsed="0.277254"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:10.386521" level="INFO">Typing text '48' into text field '//input[@id='age']'.</msg>
+<arg>${age_xpath}</arg>
+<arg>${age}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:10.383471" elapsed="0.211614"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:10.596117" level="INFO">Typing text '46057' into text field '//input[@id='salary']'.</msg>
+<arg>${salary_xpath}</arg>
+<arg>${salary}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:10.596117" elapsed="0.113347"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:10.711056" level="INFO">Typing text 'sMQmr' into text field '//input[@id='department']'.</msg>
+<arg>${department_xpath}</arg>
+<arg>${department}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:10.710043" elapsed="0.092596"/>
+</kw>
+<arg>${firstname}</arg>
+<arg>${lastname}</arg>
+<arg>${email}</arg>
+<arg>${age}</arg>
+<arg>${salary}</arg>
+<arg>${department}</arg>
+<status status="PASS" start="2026-12-31T12:17:09.707922" elapsed="1.094717"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:10.804151" level="INFO">Clicking button '//button[text()='Submit']'.</msg>
+<arg>${submit_xpath}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:10.802639" elapsed="0.100926"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-31T12:17:10.905290" level="INFO">${row_xpath} = //tbody/tr[td[1][text()='Ylffb']]</msg>
+<var>${row_xpath}</var>
+<arg>//tbody/tr[td[1][text()='{0}']]</arg>
+<arg>${firstname}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-31T12:17:10.904571" elapsed="0.002228"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${row_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-31T12:17:10.907815" elapsed="0.036445"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${usercreated_emails}</arg>
+<arg>${email}</arg>
+<doc>Adds `values` to the end of `list`.</doc>
+<status status="PASS" start="2026-12-31T12:17:10.945315" elapsed="0.000000"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${usercreated_names}</arg>
+<arg>${firstname}</arg>
+<doc>Adds `values` to the end of `list`.</doc>
+<status status="PASS" start="2026-12-31T12:17:10.946323" elapsed="0.000000"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-12-31T12:17:09.252615" elapsed="1.694717"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${i} &gt; 0">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:10.948479" level="INFO">Clicking button '//button[@id='addNewRecordButton']'.</msg>
+<arg>${addbutton_xpath}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:10.948479" elapsed="0.153379"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${firstname_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.101858" elapsed="0.050110"/>
+</kw>
+<status status="PASS" start="2026-12-31T12:17:10.947332" elapsed="0.205635"/>
+</branch>
+<status status="PASS" start="2026-12-31T12:17:10.947332" elapsed="0.205635"/>
+</if>
+<kw name="Generate Random String" owner="String">
+<msg time="2026-12-31T12:17:11.159134" level="INFO">${firstname} = gKDSX</msg>
+<var>${firstname}</var>
+<arg>5</arg>
+<arg>[LETTERS]</arg>
+<doc>Generates a string with a desired `length` from the given `chars`.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.152967" elapsed="0.010184"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-31T12:17:11.165679" level="INFO">gKDSX</msg>
+<arg>${firstname}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.165679" elapsed="0.002510"/>
+</kw>
+<kw name="Get Substring" owner="String">
+<msg time="2026-12-31T12:17:11.170190" level="INFO">${first_char} = g</msg>
+<var>${first_char}</var>
+<arg>${firstname}</arg>
+<arg>0</arg>
+<arg>1</arg>
+<doc>Returns a substring from `start` index to `end` index.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.168189" elapsed="0.002001"/>
+</kw>
+<kw name="Get Substring" owner="String">
+<msg time="2026-12-31T12:17:11.177242" level="INFO">${last_char} = X</msg>
+<var>${last_char}</var>
+<arg>${firstname}</arg>
+<arg>-1</arg>
+<doc>Returns a substring from `start` index to `end` index.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.175707" elapsed="0.003682"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-12-31T12:17:11.181396" level="INFO">${lastname} = gX</msg>
+<var>${lastname}</var>
+<arg>${first_char}${last_char}</arg>
+<doc>Returns the given values which can then be assigned to a variable.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.179389" elapsed="0.003007"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-12-31T12:17:11.185928" level="INFO">${email} = gKDSX1@gmail.com</msg>
+<var>${email}</var>
+<arg>${firstname}${i}@gmail.com</arg>
+<doc>Returns the given values which can then be assigned to a variable.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.182396" elapsed="0.005036"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-12-31T12:17:11.193006" level="INFO">${age} = 46</msg>
+<var>${age}</var>
+<arg>random.randint(20, 50)</arg>
+<arg>modules=random</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.190485" elapsed="0.002521"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-12-31T12:17:11.196022" level="INFO">${salary} = 40841</msg>
+<var>${salary}</var>
+<arg>random.randint(10000, 50000)</arg>
+<arg>modules=random</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.195518" elapsed="0.000504"/>
+</kw>
+<kw name="Generate Random String" owner="String">
+<msg time="2026-12-31T12:17:11.197549" level="INFO">${department} = RJfGl</msg>
+<var>${department}</var>
+<arg>5</arg>
+<arg>[LETTERS]</arg>
+<doc>Generates a string with a desired `length` from the given `chars`.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.197027" elapsed="0.001536"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${firstname_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.199568" elapsed="0.017722"/>
+</kw>
+<kw name="Enter Record Details" owner="support">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:11.220500" level="INFO">Typing text 'gKDSX' into text field '//input[@id='firstName']'.</msg>
+<arg>${firstname_xpath}</arg>
+<arg>${firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.220500" elapsed="0.115451"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:11.341702" level="INFO">Typing text 'gX' into text field '//input[@id='lastName']'.</msg>
+<arg>${secondname_xpath}</arg>
+<arg>${lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.337318" elapsed="0.116293"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:11.455878" level="INFO">Typing text 'gKDSX1@gmail.com' into text field '//input[@id='userEmail']'.</msg>
+<arg>${email_xpath}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.454137" elapsed="0.107941"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:11.564869" level="INFO">Typing text '46' into text field '//input[@id='age']'.</msg>
+<arg>${age_xpath}</arg>
+<arg>${age}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.563607" elapsed="0.289177"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:11.857368" level="INFO">Typing text '40841' into text field '//input[@id='salary']'.</msg>
+<arg>${salary_xpath}</arg>
+<arg>${salary}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.855798" elapsed="0.120441"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:11.978800" level="INFO">Typing text 'RJfGl' into text field '//input[@id='department']'.</msg>
+<arg>${department_xpath}</arg>
+<arg>${department}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:11.977809" elapsed="0.097170"/>
+</kw>
+<arg>${firstname}</arg>
+<arg>${lastname}</arg>
+<arg>${email}</arg>
+<arg>${age}</arg>
+<arg>${salary}</arg>
+<arg>${department}</arg>
+<status status="PASS" start="2026-12-31T12:17:11.218947" elapsed="0.856032"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:12.077074" level="INFO">Clicking button '//button[text()='Submit']'.</msg>
+<arg>${submit_xpath}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.076569" elapsed="0.102298"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-31T12:17:12.181429" level="INFO">${row_xpath} = //tbody/tr[td[1][text()='gKDSX']]</msg>
+<var>${row_xpath}</var>
+<arg>//tbody/tr[td[1][text()='{0}']]</arg>
+<arg>${firstname}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.180423" elapsed="0.002050"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${row_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.183477" elapsed="0.031162"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${usercreated_emails}</arg>
+<arg>${email}</arg>
+<doc>Adds `values` to the end of `list`.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.215646" elapsed="0.001892"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${usercreated_names}</arg>
+<arg>${firstname}</arg>
+<doc>Adds `values` to the end of `list`.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.217538" elapsed="0.002007"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-12-31T12:17:10.947332" elapsed="1.272213"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${i} &gt; 0">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:12.226047" level="INFO">Clicking button '//button[@id='addNewRecordButton']'.</msg>
+<arg>${addbutton_xpath}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.226047" elapsed="0.221559"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${firstname_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.448605" elapsed="0.044307"/>
+</kw>
+<status status="PASS" start="2026-12-31T12:17:12.219545" elapsed="0.273367"/>
+</branch>
+<status status="PASS" start="2026-12-31T12:17:12.219545" elapsed="0.273367"/>
+</if>
+<kw name="Generate Random String" owner="String">
+<msg time="2026-12-31T12:17:12.494419" level="INFO">${firstname} = pCyZZ</msg>
+<var>${firstname}</var>
+<arg>5</arg>
+<arg>[LETTERS]</arg>
+<doc>Generates a string with a desired `length` from the given `chars`.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.492912" elapsed="0.002514"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-31T12:17:12.501523" level="INFO">pCyZZ</msg>
+<arg>${firstname}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.495933" elapsed="0.011136"/>
+</kw>
+<kw name="Get Substring" owner="String">
+<msg time="2026-12-31T12:17:12.509075" level="INFO">${first_char} = p</msg>
+<var>${first_char}</var>
+<arg>${firstname}</arg>
+<arg>0</arg>
+<arg>1</arg>
+<doc>Returns a substring from `start` index to `end` index.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.508607" elapsed="0.001470"/>
+</kw>
+<kw name="Get Substring" owner="String">
+<msg time="2026-12-31T12:17:12.510588" level="INFO">${last_char} = Z</msg>
+<var>${last_char}</var>
+<arg>${firstname}</arg>
+<arg>-1</arg>
+<doc>Returns a substring from `start` index to `end` index.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.510588" elapsed="0.001009"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-12-31T12:17:12.514209" level="INFO">${lastname} = pZ</msg>
+<var>${lastname}</var>
+<arg>${first_char}${last_char}</arg>
+<doc>Returns the given values which can then be assigned to a variable.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.511597" elapsed="0.003117"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-12-31T12:17:12.516159" level="INFO">${email} = pCyZZ2@gmail.com</msg>
+<var>${email}</var>
+<arg>${firstname}${i}@gmail.com</arg>
+<doc>Returns the given values which can then be assigned to a variable.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.514714" elapsed="0.002453"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-12-31T12:17:12.519327" level="INFO">${age} = 21</msg>
+<var>${age}</var>
+<arg>random.randint(20, 50)</arg>
+<arg>modules=random</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.517167" elapsed="0.013017"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-12-31T12:17:12.540385" level="INFO">${salary} = 25757</msg>
+<var>${salary}</var>
+<arg>random.randint(10000, 50000)</arg>
+<arg>modules=random</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.531187" elapsed="0.011219"/>
+</kw>
+<kw name="Generate Random String" owner="String">
+<msg time="2026-12-31T12:17:12.545605" level="INFO">${department} = bCxAS</msg>
+<var>${department}</var>
+<arg>5</arg>
+<arg>[LETTERS]</arg>
+<doc>Generates a string with a desired `length` from the given `chars`.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.544383" elapsed="0.014410"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${firstname_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.559793" elapsed="0.133572"/>
+</kw>
+<kw name="Enter Record Details" owner="support">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:12.701935" level="INFO">Typing text 'pCyZZ' into text field '//input[@id='firstName']'.</msg>
+<arg>${firstname_xpath}</arg>
+<arg>${firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.699932" elapsed="0.125732"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:12.828222" level="INFO">Typing text 'pZ' into text field '//input[@id='lastName']'.</msg>
+<arg>${secondname_xpath}</arg>
+<arg>${lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.827203" elapsed="0.084192"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:12.913411" level="INFO">Typing text 'pCyZZ2@gmail.com' into text field '//input[@id='userEmail']'.</msg>
+<arg>${email_xpath}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:12.911395" elapsed="0.197164"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:13.111069" level="INFO">Typing text '21' into text field '//input[@id='age']'.</msg>
+<arg>${age_xpath}</arg>
+<arg>${age}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.109565" elapsed="0.273775"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:13.385037" level="INFO">Typing text '25757' into text field '//input[@id='salary']'.</msg>
+<arg>${salary_xpath}</arg>
+<arg>${salary}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.384277" elapsed="0.091980"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:13.478470" level="INFO">Typing text 'bCxAS' into text field '//input[@id='department']'.</msg>
+<arg>${department_xpath}</arg>
+<arg>${department}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.477288" elapsed="0.092537"/>
+</kw>
+<arg>${firstname}</arg>
+<arg>${lastname}</arg>
+<arg>${email}</arg>
+<arg>${age}</arg>
+<arg>${salary}</arg>
+<arg>${department}</arg>
+<status status="PASS" start="2026-12-31T12:17:12.694864" elapsed="0.876551"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:13.572862" level="INFO">Clicking button '//button[text()='Submit']'.</msg>
+<arg>${submit_xpath}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.571415" elapsed="0.088309"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-31T12:17:13.660732" level="INFO">${row_xpath} = //tbody/tr[td[1][text()='pCyZZ']]</msg>
+<var>${row_xpath}</var>
+<arg>//tbody/tr[td[1][text()='{0}']]</arg>
+<arg>${firstname}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.659724" elapsed="0.002009"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${row_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.661733" elapsed="0.021243"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${usercreated_emails}</arg>
+<arg>${email}</arg>
+<doc>Adds `values` to the end of `list`.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.682976" elapsed="0.001296"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${usercreated_names}</arg>
+<arg>${firstname}</arg>
+<doc>Adds `values` to the end of `list`.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.685299" elapsed="0.001009"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-12-31T12:17:12.219545" elapsed="1.466763"/>
+</iter>
+<var>${i}</var>
+<value>${count}</value>
+<status status="PASS" start="2026-12-31T12:17:09.247359" elapsed="4.438949"/>
+</for>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${submit_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.686308" elapsed="0.021198"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:13.709526" level="INFO">Clicking element '//button[@aria-label='Close']'.</msg>
+<arg>${closebutton_xpath}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.708519" elapsed="0.070810"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${closebutton_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.780357" elapsed="0.026317"/>
+</kw>
+<return>
+<value>${usercreated_names}</value>
+<value>${usercreated_emails}</value>
+<status status="PASS" start="2026-12-31T12:17:13.807691" elapsed="0.000000"/>
+</return>
+<msg time="2026-12-31T12:17:13.808690" level="INFO">${usercreated_names} = ['Ylffb', 'gKDSX', 'pCyZZ']</msg>
+<msg time="2026-12-31T12:17:13.809698" level="INFO">${usercreated_emails} = ['Ylffb0@gmail.com', 'gKDSX1@gmail.com', 'pCyZZ2@gmail.com']</msg>
+<var>${usercreated_names}</var>
+<var>${usercreated_emails}</var>
+<arg>${count}</arg>
+<status status="PASS" start="2026-12-31T12:17:09.215930" elapsed="4.594770"/>
+</kw>
+<kw name="Get Length" owner="BuiltIn">
+<msg time="2026-12-31T12:17:13.815982" level="INFO">Length is 3.</msg>
+<msg time="2026-12-31T12:17:13.815982" level="INFO">${count} = 3</msg>
+<var>${count}</var>
+<arg>${usercreated_names}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.811696" elapsed="0.005818"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-31T12:17:13.826177" level="INFO">3</msg>
+<arg>${count}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.826177" elapsed="0.001515"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-12-31T12:17:13.830367" level="INFO">${random_index} = 1</msg>
+<var>${random_index}</var>
+<arg>random.randint(0, ${count}-1)</arg>
+<arg>modules=random</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.827692" elapsed="0.004195"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-12-31T12:17:13.840672" level="INFO">${random_name} = gKDSX</msg>
+<var>${random_name}</var>
+<arg>${usercreated_names}[${random_index}]</arg>
+<doc>Returns the given values which can then be assigned to a variable.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.832890" elapsed="0.009780"/>
+</kw>
+<kw name="Update Employee" owner="support">
+<kw name="Generate Random String" owner="String">
+<msg time="2026-12-31T12:17:13.849821" level="INFO">${new_firstname} = VpTTZ</msg>
+<var>${new_firstname}</var>
+<arg>5</arg>
+<arg>[LETTERS]</arg>
+<doc>Generates a string with a desired `length` from the given `chars`.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.848822" elapsed="0.002005"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-31T12:17:13.857430" level="INFO">${edit_name} = //tr[td[1][text()='gKDSX']]//span[@title='Edit']</msg>
+<var>${edit_name}</var>
+<arg>//tr[td[1][text()='{0}']]//span[@title='Edit']</arg>
+<arg>${name}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.852830" elapsed="0.008119"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${edit_name}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.861960" elapsed="0.019020"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:13.883050" level="INFO">Clicking element '//tr[td[1][text()='gKDSX']]//span[@title='Edit']'.</msg>
+<arg>${edit_name}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.882050" elapsed="0.056748"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-31T12:17:18.953197" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-31T12:17:13.939903" elapsed="5.014289"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${firstname_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-31T12:17:18.956724" elapsed="0.044319"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>${firstname_xpath}</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.001043" elapsed="0.041194"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:19.044235" level="INFO">Typing text 'VpTTZ' into text field '//input[@id='firstName']'.</msg>
+<arg>${firstname_xpath}</arg>
+<arg>${new_firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.043236" elapsed="0.089573"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:19.135211" level="INFO">Clicking button '//button[text()='Submit']'.</msg>
+<arg>${submit_xpath}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.134168" elapsed="0.103982"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-31T12:17:19.241654" level="INFO">Updated gKDSX to VpTTZ</msg>
+<arg>Updated ${name} to ${new_firstname}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.239149" elapsed="0.002505"/>
+</kw>
+<return>
+<value>${new_firstname}</value>
+<status status="PASS" start="2026-12-31T12:17:19.244169" elapsed="0.001939"/>
+</return>
+<msg time="2026-12-31T12:17:19.249142" level="INFO">${updated_name} = VpTTZ</msg>
+<var>${updated_name}</var>
+<arg>${random_name}</arg>
+<status status="PASS" start="2026-12-31T12:17:13.846290" elapsed="5.403859"/>
+</kw>
+<kw name="Set List Value" owner="Collections">
+<arg>${usercreated_names}</arg>
+<arg>${random_index}</arg>
+<arg>${updated_name}</arg>
+<doc>Sets the value of `list` specified by `index` to the given `value`.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.252123" elapsed="0.002130"/>
+</kw>
+<kw name="Delete Employee" owner="support">
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:19.269192" level="INFO">${delete_count} = 6</msg>
+<var>${delete_count}</var>
+<arg>//tbody/tr</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.255784" elapsed="0.014832"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-31T12:17:19.274708" level="INFO">6</msg>
+<arg>${delete_count}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.271629" elapsed="0.003079"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-12-31T12:17:19.278105" level="INFO">${delete_index} = 6</msg>
+<var>${delete_index}</var>
+<arg>${delete_count}-${i}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.277081" elapsed="0.001024"/>
+</kw>
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:19.292019" level="INFO">${delete_count} = 6</msg>
+<var>${delete_count}</var>
+<arg>//tbody/tr</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.279106" elapsed="0.013894"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-31T12:17:19.294509" level="INFO">6</msg>
+<arg>${delete_count}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.293000" elapsed="0.002519"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-31T12:17:19.301053" level="INFO">${delete_xpath} = (//tbody/tr)[6]//span[@title='Delete']</msg>
+<var>${delete_xpath}</var>
+<arg>(//tbody/tr)[{}]//span[@title='Delete']</arg>
+<arg>${delete_count}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.296027" elapsed="0.006338"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:19.305393" level="INFO">Clicking element '(//tbody/tr)[6]//span[@title='Delete']'.</msg>
+<arg>${delete_xpath}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.303441" elapsed="0.167972"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-12-31T12:17:19.275714" elapsed="0.196683"/>
+</iter>
+<iter>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-12-31T12:17:19.475540" level="INFO">${delete_index} = 5</msg>
+<var>${delete_index}</var>
+<arg>${delete_count}-${i}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.474474" elapsed="0.002073"/>
+</kw>
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:19.490405" level="INFO">${delete_count} = 3</msg>
+<var>${delete_count}</var>
+<arg>//tbody/tr</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.477053" elapsed="0.014359"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-31T12:17:19.491412" level="INFO">3</msg>
+<arg>${delete_count}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.491412" elapsed="0.001676"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-31T12:17:19.495601" level="INFO">${delete_xpath} = (//tbody/tr)[3]//span[@title='Delete']</msg>
+<var>${delete_xpath}</var>
+<arg>(//tbody/tr)[{}]//span[@title='Delete']</arg>
+<arg>${delete_count}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.493088" elapsed="0.004080"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:19.502470" level="INFO">Clicking element '(//tbody/tr)[3]//span[@title='Delete']'.</msg>
+<arg>${delete_xpath}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.497168" elapsed="0.172070"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-12-31T12:17:19.472397" elapsed="0.198461"/>
+</iter>
+<iter>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-12-31T12:17:19.672863" level="INFO">${delete_index} = 1</msg>
+<var>${delete_index}</var>
+<arg>${delete_count}-${i}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.671863" elapsed="0.001676"/>
+</kw>
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:19.687544" level="INFO">${delete_count} = 2</msg>
+<var>${delete_count}</var>
+<arg>//tbody/tr</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.674545" elapsed="0.012999"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-31T12:17:19.691555" level="INFO">2</msg>
+<arg>${delete_count}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.688562" elapsed="0.002993"/>
+</kw>
+<kw name="Format String" owner="String">
+<msg time="2026-12-31T12:17:19.692863" level="INFO">${delete_xpath} = (//tbody/tr)[2]//span[@title='Delete']</msg>
+<var>${delete_xpath}</var>
+<arg>(//tbody/tr)[{}]//span[@title='Delete']</arg>
+<arg>${delete_count}</arg>
+<doc>Formats a `template` using the given `positional` and `named` arguments.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.691555" elapsed="0.001308"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-31T12:17:19.694561" level="INFO">Clicking element '(//tbody/tr)[2]//span[@title='Delete']'.</msg>
+<arg>${delete_xpath}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.692863" elapsed="0.087783"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-12-31T12:17:19.670858" elapsed="0.110748"/>
+</iter>
+<var>${i}</var>
+<value>3</value>
+<status status="PASS" start="2026-12-31T12:17:19.275714" elapsed="0.505892"/>
+</for>
+<status status="PASS" start="2026-12-31T12:17:19.255261" elapsed="0.526850"/>
+</kw>
+<status status="PASS" start="2026-12-31T12:17:07.262283" elapsed="12.519828"/>
+</kw>
+<status status="PASS" start="2026-12-31T12:17:07.260762" elapsed="12.521349"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-31T12:17:19.782111" elapsed="2.706413"/>
+</kw>
+<status status="PASS" start="2026-12-31T12:16:56.307409" elapsed="26.181115"/>
+</test>
+<status status="PASS" start="2026-12-31T12:16:56.008631" elapsed="26.488939"/>
+</suite>
+<status status="PASS" start="2026-12-31T12:16:55.964964" elapsed="26.540155"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="DemoQA" id="s1" pass="1" fail="0" skip="0">DemoQA</stat>
+<stat name="Test" id="s1-s1" pass="1" fail="0" skip="0">DemoQA.Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

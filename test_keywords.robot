@@ -22,21 +22,30 @@ The user should be able to open Demosite
 
 The user should be able to select widgets   
     
-   Select Menu    ${widget_xpath}    ${elements_xpath}
+   Select Menu    widgets    1   
+The user should be able to select Elements
+    Select Menu    elements    1
+   
 
    
 The user should be able to add records 
 
-    Wait Until Keyword Succeeds   2x   2    Click Element    ${webtables_xpath}
+    Click Element    ${webtables_xpath}
     Sleep    1s
     Click Button    ${addbutton_xpath}
 
-    ${count}=    Get Length    ${firstName}
+    ${count}=    Set Variable    3
+    ${usercreated_names}    ${usercreated_emails}=    Entering the details    ${count}
+
+    ${count}=    Get Length    ${usercreated_names}
     Log    ${count}
 
+    ${random_index}=    Evaluate    random.randint(0, ${count}-1)    modules=random
 
-    Entering the details    ${count}
-    Update Employee Salary   ${name}    ${updated_salary}
-    Sleep    3s    
-    Delete Created Records    ${count}     
-  
+    ${random_name}=    Set Variable    ${usercreated_names}[${random_index}]
+
+    ${updated_name}=    Update Employee    ${random_name}
+
+    Set List Value    ${usercreated_names}    ${random_index}    ${updated_name}
+
+    Delete Employee    
